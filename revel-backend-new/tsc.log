@@ -1,0 +1,5 @@
+﻿src/modules/events/routes.ts(4,21): error TS2307: Cannot find module 'slugify' or its corresponding type declarations.
+src/modules/events/routes.ts(129,10): error TS2345: Argument of type '{ updatedAt: Date; name?: string | undefined; description?: string | undefined; cityId?: string | undefined; organizationId?: string | undefined; address?: string | undefined; ... 17 more ...; tagIds?: string[] | undefined; }' is not assignable to parameter of type '{ name?: string | SQL<unknown> | PgColumn<ColumnBaseConfig<ColumnDataType, string>, {}, {}> | undefined; slug?: string | SQL<unknown> | PgColumn<...> | undefined; ... 30 more ...; checkInEndsAt?: SQL<...> | ... 3 more ... | undefined; }'.
+  Types of property 'startAt' are incompatible.
+    Type 'string | undefined' is not assignable to type 'SQL<unknown> | Date | PgColumn<ColumnBaseConfig<ColumnDataType, string>, {}, {}> | undefined'.
+      Type 'string' is not assignable to type 'SQL<unknown> | Date | PgColumn<ColumnBaseConfig<ColumnDataType, string>, {}, {}> | undefined'.

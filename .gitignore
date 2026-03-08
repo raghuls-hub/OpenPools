@@ -1,0 +1,4 @@
+.env
+/revel-backend-new/node_modules
+/revel-frontend-new/node_modules
+/node_modules

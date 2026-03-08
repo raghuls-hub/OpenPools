@@ -1,0 +1,20 @@
+﻿src/api/client.ts(4,29): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/pages/auth/AccountPage.tsx(18,44): error TS2769: No overload matches this call.
+  Overload 3 of 3, '(options: UseQueryOptions<AxiosResponse<User, any, {}>, Error, AxiosResponse<User, any, {}>, string[]>, queryClient?: QueryClient | undefined): UseQueryResult<...>', gave the following error.
+    Type '(r: AxiosResponse<User, any, {}>) => User' is not assignable to type '(data: AxiosResponse<User, any, {}>) => AxiosResponse<User, any, {}>'.
+      Type 'User' is missing the following properties from type 'AxiosResponse<User, any, {}>': data, status, statusText, headers, config
+  Overload 3 of 3, '(options: UseQueryOptions<AxiosResponse<User, any, {}>, Error, AxiosResponse<User, any, {}>, string[]>, queryClient?: QueryClient | undefined): UseQueryResult<...>', gave the following error.
+    Type '{ data: User; } | undefined' is not assignable to type 'AxiosResponse<User, any, {}> | InitialDataFunction<AxiosResponse<User, any, {}>> | undefined'.
+      Type '{ data: User; }' is not assignable to type 'AxiosResponse<User, any, {}> | InitialDataFunction<AxiosResponse<User, any, {}>> | undefined'.
+        Type '{ data: User; }' is missing the following properties from type 'AxiosResponse<User, any, {}>': status, statusText, headers, config
+src/pages/auth/AccountPage.tsx(96,29): error TS2339: Property 'profilePictureThumbnail' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(97,41): error TS2339: Property 'profilePictureThumbnail' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(102,63): error TS2339: Property 'username' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(103,72): error TS2339: Property 'email' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(112,31): error TS2339: Property 'profilePictureThumbnail' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(131,26): error TS2339: Property 'emailVerified' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(156,54): error TS2339: Property 'totpActive' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(157,31): error TS2339: Property 'totpActive' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(161,28): error TS2339: Property 'totpActive' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/auth/AccountPage.tsx(181,27): error TS2339: Property 'totpActive' does not exist on type 'AxiosResponse<User, any, {}>'.
+src/pages/public/EventDetailPage.tsx(3,33): error TS2459: Module '"../../api/client"' declares 'useAuthStore' locally, but it is not exported.
